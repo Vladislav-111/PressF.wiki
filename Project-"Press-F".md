@@ -19,12 +19,12 @@
 >![use-case](https://sun9-44.userapi.com/impf/-HrYMclOYVJ2dUhZ-ze3BIVgO6ivMRXWjuIUzw/SEErWSGcYnY.jpg?size=985x632&quality=96&sign=485fc107687d3ff07fa0fcd125c2f8f1&type=album)
 ## Результат
 ### 1 неделя
-Полетаев Влад - wiki-страница (https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Project-%22Press-F%22)
+Полетаев Влад - wiki-страница (https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
 
-Трошин Станислав - git репозиторий (https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Репозиторий)
+Трошин Станислав - git репозиторий (https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
 ### 2 неделя
-Трошин Станислав - диаграмма USE-CASE (https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Диаграмма-USECASE)
+Трошин Станислав - диаграмма USE-CASE (https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
 
-Полетаев Владислав - ER-диаграмма(https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/ER-Diagram)
+Полетаев Владислав - ER-диаграмма(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
 ## Автор wiki
 [Полетаев Владислав Валерьевич](https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Полетаев-Владислав).
