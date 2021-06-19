@@ -20,6 +20,9 @@
 
 ER-диаграмма
 > ![](https://sun9-20.userapi.com/impg/S7AtnDOO6GMLCmy1ALQDcSnf7KblQh-v1JPOCA/ijkqecvbqbU.jpg?size=797x291&quality=96&sign=363125698be09f4e02d042d8febb6dee&type=album)
+
+Диаграмма классов
+> ![](https://sun9-40.userapi.com/impg/wWXAl8cVGGnLQFWq2QiNtxNwOV4WYPATZeLfdQ/PSXA7_TDKP8.jpg?size=690x582&quality=96&sign=794e45f346fce60fad32dc287944c103&type=album)
 ## Результат
 ### 1 неделя
 Полетаев Влад - wiki-страница (https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
