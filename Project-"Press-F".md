@@ -35,5 +35,7 @@ ER-диаграмма
 Трошин Станислав - диаграмма USE-CASE (https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
 
 Полетаев Владислав - ER-диаграмма(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
+## 3 неделя
+Полетаев Владислав - диаграмма классов(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
 ## Автор wiki
 [Полетаев Владислав Валерьевич](https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Полетаев-Владислав).
