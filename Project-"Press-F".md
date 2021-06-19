@@ -23,6 +23,9 @@ ER-диаграмма
 
 Диаграмма классов
 > ![](https://sun9-40.userapi.com/impg/wWXAl8cVGGnLQFWq2QiNtxNwOV4WYPATZeLfdQ/PSXA7_TDKP8.jpg?size=690x582&quality=96&sign=794e45f346fce60fad32dc287944c103&type=album)
+
+Диаграмма алгоритмов
+> ![](https://sun9-24.userapi.com/impg/TZLQJxirIK8UxFlrwTvDmowgPzbWbjwSM4RWeg/7nWG42r-SYs.jpg?size=486x723&quality=96&sign=c430227655764f7eef35f4a10562116e&type=album)
 ## Результат
 ### 1 неделя
 Полетаев Влад - wiki-страница (https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
