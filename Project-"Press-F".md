@@ -12,7 +12,8 @@
 
 С каждого врага падают ресурсы, которые нужны для покупки новых оборонительных сооружений.
 ## Репозиторий
-[Диаграмма структуры репозитория](https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Репозиторий)
+Диаграмма структуры репозитория
+> ![w](https://sun9-43.userapi.com/impf/vwocdFdWyB3t38YEzTk_X_Sq1xJg4ouBYLo82Q/o5N2YO1OQRE.jpg?size=729x581&quality=96&sign=30a1a6e96fa8afb1dc314aee7e452a53&type=album)
 
 Диаграмма USECASE
 >![use-case](https://sun9-44.userapi.com/impf/-HrYMclOYVJ2dUhZ-ze3BIVgO6ivMRXWjuIUzw/SEErWSGcYnY.jpg?size=985x632&quality=96&sign=485fc107687d3ff07fa0fcd125c2f8f1&type=album)
