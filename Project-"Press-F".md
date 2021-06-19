@@ -17,6 +17,9 @@
 
 Диаграмма USECASE
 >![use-case](https://sun9-44.userapi.com/impf/-HrYMclOYVJ2dUhZ-ze3BIVgO6ivMRXWjuIUzw/SEErWSGcYnY.jpg?size=985x632&quality=96&sign=485fc107687d3ff07fa0fcd125c2f8f1&type=album)
+
+ER-диаграмма
+> ![](https://sun9-20.userapi.com/impg/S7AtnDOO6GMLCmy1ALQDcSnf7KblQh-v1JPOCA/ijkqecvbqbU.jpg?size=797x291&quality=96&sign=363125698be09f4e02d042d8febb6dee&type=album)
 ## Результат
 ### 1 неделя
 Полетаев Влад - wiki-страница (https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
