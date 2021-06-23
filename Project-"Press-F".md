@@ -27,7 +27,7 @@ ER-диаграмма
 Диаграмма алгоритмов
 > ![](https://sun9-24.userapi.com/impg/TZLQJxirIK8UxFlrwTvDmowgPzbWbjwSM4RWeg/7nWG42r-SYs.jpg?size=486x723&quality=96&sign=c430227655764f7eef35f4a10562116e&type=album)
 ## Результат
-[Тестирование](https://docs.google.com/spreadsheets/d/11ZOLI2BE-XHUPI0KC0QnVfPTNmXb4iNZ52aLqJnansU/edit#gid=2095065457)
+[Стратегия тестирования](https://docs.google.com/spreadsheets/d/11ZOLI2BE-XHUPI0KC0QnVfPTNmXb4iNZ52aLqJnansU/edit#gid=2095065457)
 
 ### 1 неделя
 Полетаев Влад - wiki-страница (https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
@@ -39,5 +39,13 @@ ER-диаграмма
 Полетаев Владислав - ER-диаграмма(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
 ## 3 неделя
 Полетаев Владислав - диаграмма классов(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
+## 4 неделя
+Трошин Станислав - Интерфейс, База данных
+
+Полетаев Владислав - Сервер, База данных
+## 5 неделя
+Трошин Станислав - Стратегия тестирования, Диаграмма алгоритмов(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
+
+Полетаев Владислав - Стратегия тестирования
 ## Автор wiki
 [Полетаев Владислав Валерьевич](https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Полетаев-Владислав).
