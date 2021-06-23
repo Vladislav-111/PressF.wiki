@@ -44,8 +44,8 @@ ER-диаграмма
 
 Полетаев Владислав - Сервер, База данных
 ## 5 неделя
-Трошин Станислав - Стратегия тестирования, Диаграмма алгоритмов(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
+Трошин Станислав - Стратегия тестирования(https://docs.google.com/spreadsheets/d/11ZOLI2BE-XHUPI0KC0QnVfPTNmXb4iNZ52aLqJnansU/edit#gid=2095065457), Диаграмма алгоритмов(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
 
-Полетаев Владислав - Стратегия тестирования
+Полетаев Владислав - Стратегия тестирования(https://docs.google.com/spreadsheets/d/11ZOLI2BE-XHUPI0KC0QnVfPTNmXb4iNZ52aLqJnansU/edit#gid=2095065457)
 ## Автор wiki
 [Полетаев Владислав Валерьевич](https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Полетаев-Владислав).
