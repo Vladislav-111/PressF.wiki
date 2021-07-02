@@ -33,6 +33,7 @@ ER-диаграмма
 > ![](https://sun9-22.userapi.com/impg/Sxqvanrofopfg90gW9Z0A8R1P3KdVK44es0xxQ/PfMI88DjJaA.jpg?size=837x770&quality=96&sign=aacce2ccf3810fefbc1fedf21b757168&type=album)
 ## Результат
 [Стратегия тестирования](https://docs.google.com/spreadsheets/d/11ZOLI2BE-XHUPI0KC0QnVfPTNmXb4iNZ52aLqJnansU/edit#gid=2095065457)
+[ТЗ](https://docs.google.com/document/d/1Tmx0L6Fw2_6KXFUV-OBroDy6va5CNM01FdRRnpRqoQM/edit#heading=h.gjdgxs)
 
 ### 1 неделя
 Полетаев Влад - wiki-страница (https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
