@@ -38,7 +38,9 @@ ER-диаграмма
 
 Полетаев Владислав - ER-диаграмма(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F")
 ## 3 неделя
-Полетаев Владислав - диаграмма классов(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F"), Сервер()
+Полетаев Владислав - диаграмма классов(https://github.com/Vladislav-111/PressF/wiki/Project-"Press-F"), Сервер(https://github.com/Vladislav-111/PressF)
+
+Трошин Станислав - Сервер(https://github.com/Vladislav-111/PressF), Пользовательский интерфейс(https://github.com/Vladislav-111/PressF), База данных.
 ## 4 неделя
 Трошин Станислав - Интерфейс, База данных
 
