@@ -25,7 +25,12 @@ ER-диаграмма
 > ![](https://sun9-40.userapi.com/impg/wWXAl8cVGGnLQFWq2QiNtxNwOV4WYPATZeLfdQ/PSXA7_TDKP8.jpg?size=690x582&quality=96&sign=794e45f346fce60fad32dc287944c103&type=album)
 
 Диаграмма алгоритмов
+
+Пользователь
 > ![](https://sun9-24.userapi.com/impg/TZLQJxirIK8UxFlrwTvDmowgPzbWbjwSM4RWeg/7nWG42r-SYs.jpg?size=486x723&quality=96&sign=c430227655764f7eef35f4a10562116e&type=album)
+
+Сервер
+> ![](https://sun9-22.userapi.com/impg/Sxqvanrofopfg90gW9Z0A8R1P3KdVK44es0xxQ/PfMI88DjJaA.jpg?size=837x770&quality=96&sign=aacce2ccf3810fefbc1fedf21b757168&type=album)
 ## Результат
 [Стратегия тестирования](https://docs.google.com/spreadsheets/d/11ZOLI2BE-XHUPI0KC0QnVfPTNmXb4iNZ52aLqJnansU/edit#gid=2095065457)
 
